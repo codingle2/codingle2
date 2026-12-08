@@ -37,7 +37,7 @@
 - 🧩 UI와 비즈니스 로직을 분리하고, 재사용성과 유지보수성을 고려한 컴포넌트 및 폴더 구조를 설계하는 데 관심이 많습니다.
 - 🏗️ 1인 개발 프로젝트 MOODA에서 Offline-First 기반 데이터 동기화와 CRUD 압축 큐를 설계하고 구현했습니다.
 - 🚀 프로젝트에서는 팀장과 운영진 역할을 맡아 기획, 구조 설계, 협업 방향 정리, 개발 및 배포까지 다수 경험.
-- 👕 2020~2021년 소상공인 의류 플랫폼 **시옷**을 창업해 약 9개월간 사업 기획과 개발, 대표 역할을 경험했습니다. 사업은 성공하지 못했지만 고객·사업자 인터뷰부터 시장 조사, 프로토타입 제작까지 제품을 만드는 과정을 배웠습니다.
+- 👕 2020~2021년 소상공인 의류 플랫폼 **시옷**을 창업해 약 9개월간 사업 기획과 개발, 대표 역할을 경험했습니다.
 
 ---
 
@@ -238,24 +238,6 @@
 - Offline-First, 로컬 데이터베이스, 큐 기반 동기화 구조
 - 데이터 무결성, 트랜잭션, 동시성 제어 등 백엔드 기본기
 - 기획부터 UI/UX, 개발, 배포 및 운영까지 이어지는 서비스 개발 경험
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=codingle2&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=codingle2&layout=compact&theme=tokyonight" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codingle2&theme=react-dark" width="100%" alt="GitHub Activity Graph" />
-</div>
 
 ---
 
